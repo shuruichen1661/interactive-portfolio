@@ -1,0 +1,221 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>陈舒瑞 · 我的简历</title>
+<style>
+*{box-sizing:border-box}html{--paper:#faf9f4;--ink:#26173f;--violet:#683acc;--line:#27144230;scroll-behavior:smooth;scroll-padding-top:76px;background:var(--paper);color:var(--ink);font:16px/1.65 Arial,"PingFang SC","Microsoft YaHei",sans-serif}
+body,h1,h2,h3,p,ul{margin:0}a,button{color:inherit;text-decoration:none}button{cursor:pointer;border:none;background:none;padding:0;font:inherit}a:hover,button:hover,nav .active{color:var(--violet)}:focus-visible{outline:3px solid #9055f9;outline-offset:5px}
+header,footer,nav,.bar,[class$="-header"]{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.bar,header,footer,article{width:min(90%,1150px);margin:auto}.bar{height:62px;font-size:14px}.bar b{letter-spacing:.12em}.spark{display:inline-block;color:var(--violet);font-size:23px;line-height:1;vertical-align:middle}
+.hero{text-align:center;display:flex;flex-direction:column;justify-content:space-evenly;align-items:center;min-height:calc(100svh - 62px);padding:1vh 0 3vh;gap:20px}
+h1{width:min(90vw,112vh,1160px);line-height:1}svg{display:block;width:100%;overflow:visible}text{font-family:Impact,"Arial Black","Helvetica Neue",Arial,sans-serif;font-weight:1000;fill:currentColor;stroke:currentColor;stroke-width:3px}
+.deck{--w:min(22vw,27vh,268px);display:flex;isolation:isolate;align-items:center;padding:calc(var(--w)*.135) 0;perspective:1200px}
+.tile{position:relative;width:var(--w);aspect-ratio:1;border-radius:17%;overflow:hidden;background:#d4c3ef;box-shadow:0 4px 8px #24163915,0 24px 34px -12px #24163950;transform:translateY(var(--y)) rotate(var(--r));transition:transform .42s cubic-bezier(.2,.78,.24,1.24),margin .42s,box-shadow .42s;animation:deal .65s calc(var(--i)*85ms) backwards;cursor:zoom-in}
+.tile+.tile{margin-left:calc(var(--w)*-.29)}.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.tile:first-child img{object-position:32% center}.tile:nth-child(2) img{width:239%;height:auto;top:-38%;left:-1%}.tile:nth-child(3) img{object-position:center 48%}.tile:last-child img{width:425%;height:auto;left:-213%;top:-44%}
+@keyframes deal{from{opacity:0;transform:translateY(25%) rotate(-12deg) scale(.86)}}
+@media(hover:hover){.deck:hover .tile+.tile{margin-left:calc(var(--w)*-.12)}.tile:hover{z-index:3;transform:translateY(-12%) rotate(0deg) scale(1.09);box-shadow:0 34px 46px -15px #25163d66}}
+.tile:focus-visible{z-index:4;transform:translateY(-10%);outline-offset:3px}
+.tag{width:min(82vw,91vh,925px);color:#aa95cb}.tag text{stroke-width:2}
+.down{display:flex;align-items:center;gap:14px;font-size:14px;letter-spacing:.12em;font-weight:bold}.down i{font:22px/36px Arial;width:38px;border:1px solid;border-radius:50%;transition:transform .25s}.down:hover i{transform:translateY(4px)}
+header{position:sticky;top:0;z-index:6;background:var(--paper);height:62px;border-block:1px solid var(--line);font-size:14px}nav{gap:3vw}header b{letter-spacing:.15em}
+section{padding:48px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:28% 1fr;gap:24px 4%}
+section>*{grid-column:2}section>h2,#about>small{grid-area:1/1;align-self:start}section>h2+*,.lead{grid-row:1}#about{display:block;padding-left:32%;position:relative}#about small{position:absolute;left:0;top:55px;width:28%}
+.lead{font-size:clamp(22px,2.15vw,34px);line-height:1.4;font-weight:bold;margin-bottom:18px}
+p,li,.work em{color:#514a60}p{margin-top:7px}small,h2:before,.time{font:13px/1.6 monospace;color:var(--violet)}
+h2{font-size:23px}article{counter-reset:n}section:not(#about){counter-increment:n}h2:before{content:counter(n,decimal-leading-zero) ' / ';margin-right:9px}h3{font-size:19px}.time{flex:none}.school,.company,.role,.status,.label,.project-link{color:var(--violet)}
+ul{padding-left:1.25em;margin-top:10px}li::marker{color:var(--violet)}
+.work{text-align:left;padding:0 0 20px;border-bottom:1px solid var(--line);transition:transform .25s}.work:hover{transform:translateX(5px)}.work strong{font-size:20px}.work span{float:right;color:var(--violet);font-size:14px}.work em{display:block;font-style:normal;margin-top:8px}.project-link{display:inline-block;margin-top:14px}
+.honors-grid,.skills-grid ul{display:flex;gap:8px 22px;flex-wrap:wrap;list-style:none;padding:0;margin-top:8px}.skill-category+.skill-category{margin-top:22px}.honor-item{border-bottom:1px solid var(--line)}
+.icon{display:none}.contact-item>div{display:flex;gap:18px;overflow-wrap:anywhere}footer{padding:32px 0}
+dialog{background:#181023;color:white;border:0;padding:12px;width:fit-content;max-width:96vw;max-height:95svh;border-radius:14px}dialog::backdrop{background:#170e2ad9}dialog img{display:block;max-width:90vw;max-height:73svh;object-fit:contain;margin:auto}dialog div{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:6px}dialog button{font-size:23px;padding:4px 9px;color:white}dialog button:hover{color:#d1aaff}
+@media(max-width:720px){.hero{min-height:0;padding:6vh 0;gap:6vh}.deck{--w:25vw}.bar{height:54px}header b,header>a{display:none}nav{width:100%;gap:0}section,#about{display:block;padding:32px 0}#about small{position:static;width:auto}h2,.lead{margin:12px 0 20px}section>div+div{margin-top:22px}.work{display:block;width:100%;margin-top:18px}.work span{float:none;display:block}[class$="-header"]{display:block}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+@media print{header,footer,.bar,.deck,.down,.tag,.project-link,.work span,dialog{display:none!important}.hero{min-height:0}h1{width:50%}section,#about{padding:14px 0;break-inside:avoid}}
+
+.hero .tag{display:flex;align-items:center;width:min(94vw,108vh,1080px);gap:1%}
+.tag svg{width:84%;flex:none}
+.mascot{display:block;position:relative;width:15%;aspect-ratio:2/3;flex:none}
+.mascot img{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.signature{position:absolute;left:0;top:46px;width:29%}
+.signature strong{display:block;font-size:clamp(38px,5vw,64px);line-height:1.18;letter-spacing:.05em}
+#about .signature small{position:static;display:block;width:auto;letter-spacing:.19em;margin-top:8px}
+@media(max-width:720px){.signature{position:static;width:auto;margin-bottom:20px}.hero .tag svg{width:80%}.mascot{width:19%}}
+@media print{.hero .tag{display:none}.signature{position:static;width:auto}#about{padding-left:0}}
+</style></head><body id="top">
+<div class="bar"><b><span class="spark">✦</span> 个人简历</b><a href="index.html">返回作品集 ↗</a></div>
+<main><div class="hero"><h1 aria-label="陈舒瑞 Shurui Chen"><svg aria-hidden="true" viewBox="0 0 1000 158"><text x="5" y="145" font-size="190" textLength="990" lengthAdjust="spacingAndGlyphs">SHURUI CHEN</text></svg></h1>
+<div class="deck"><button class="tile" aria-label="放大查看悦荟荟 · 商业 IP" style="--i:0;--r:-6deg;--y:4%"><img src="yuehui-original-cover.jpg" alt="悦荟荟 · 商业 IP"></button><button class="tile" aria-label="放大查看《咚咚》 · 非遗动画" style="--i:1;--r:3deg;--y:-5%"><img src="dongdong-intro-clean.svg" alt="《咚咚》 · 非遗动画"></button><button class="tile" aria-label="放大查看糯小粽 · 端午文化 IP" style="--i:2;--r:-4deg;--y:5%"><img src="nuo-original-cover.jpg" alt="糯小粽 · 端午文化 IP"></button><button class="tile" aria-label="放大查看静态海报 · 视觉设计" style="--i:3;--r:5deg;--y:-3%"><img src="zh-25.jpg" alt="静态海报 · 视觉设计"></button></div>
+<div class="tag"><svg viewBox="0 0 960 206" aria-label="Animation &amp; Character Design"><text x="139" y="91" font-size="119" textLength="682" lengthAdjust="spacingAndGlyphs">ANIMATION &amp;</text><text x="5" y="194" font-size="119" textLength="950" lengthAdjust="spacingAndGlyphs">CHARACTER DESIGN</text></svg><a class="mascot" href="#about" aria-label="认识陈舒瑞，前往个人介绍"><img alt="" src="shurui-avatar.png"></a></div>
+<a class="down" href="#about">阅读简历 <i>↓</i></a></div>
+<header><b>简历目录</b><nav><a href="#education">教育</a><a href="#internship">实习</a><a href="#projects">项目</a><a href="#practice">实践</a><a href="#skills">技能</a><a href="#contact">联系</a></nav><a href="index.html#works">作品索引 ↗</a></header>
+<article><section id="about"><div class="signature"><strong>陈舒瑞</strong><small>SHURUI CHEN</small></div>
+<div class="lead">我用动画和角色设计，讲述地方文化里的故事。</div>
+<p>我本科主修动画，目前在香港岭南大学攻读艺术科技与商业理学硕士。从三门峡的捶草印花到端午的粽叶与香囊，我喜欢从手艺和日常物件出发，为角色设计造型、动作和故事。</p>
+<a class="project-link" href="#projects">查看项目经历 ↓</a>　 <a href="#contact">联系我 ↗</a></section><section id="education" class="section">
+            <h2>教育经历</h2>
+            
+            <div class="education-item">
+                <div class="education-header">
+                    <div>
+                        <h3>艺术科技与商业理学硕士（ATB）</h3>
+                        <p class="school">香港岭南大学</p>
+                    </div>
+                    <span class="time">2026.09 - 2027.08</span>
+                </div>
+                <p class="coursework"><strong>核心课程：</strong>艺科融合、设计思维与创新、互动艺术与科技、艺术金融和科技、从人工智能到NFTs</p>
+                <p class="status">在读</p>
+            </div>
+
+            <div class="education-item">
+                <div class="education-header">
+                    <div>
+                        <h3>动画专业本科</h3>
+                        <p class="school">河南城建学院</p>
+                    </div>
+                    <span class="time">2020.09 - 2024.07</span>
+                </div>
+                <p class="coursework"><strong>核心课程：</strong>动画角色设计、剧本与分镜头设计、三维动画设计、互动媒体设计基础、动画策划与项目推广</p>
+                <p class="achievement">平均成绩：88.07/100  |  平均绩点：3.88/5.0</p>
+            </div>
+        </section><section id="internship" class="section">
+            <h2>实习经历</h2>
+            <div class="experience-item">
+                <div class="experience-header">
+                    <div>
+                        <h3>动画助理</h3>
+                        <p class="company">郑州西基动漫科技有限公司</p>
+                    </div>
+                    <span class="time">2023.11 - 2024.01</span>
+                </div>
+                <ul class="responsibilities">
+                    <li>根据分镜脚本，在 Maya 中调整角色动作与表情，输出三维动画片段所需的素材。</li>
+                    <li>协助动画师整理和归档项目素材，配合团队完成三维动画制作。</li>
+                    
+                </ul>
+            </div>
+        </section><section id="projects"><h2>项目经历</h2>
+<button class="work" aria-haspopup="dialog"><span>01　预览 ↗</span><strong>西安悦荟广场 · 悦荟荟</strong><br><small>2024.02 – 2024.03</small><em>从年轻顾客的购物体验出发，把唐代文化元素与商场场景结合。独立完成角色设定和表情设计，绘制三视图与系列海报。</em></button>
+<button class="work" aria-haspopup="dialog"><span>02　预览 ↗</span><strong>端午文化 IP · 糯小粽</strong><br><small>2024.03 – 2024.04</small><em>调研端午民俗与青年审美，从粽叶、香囊中提取造型元素。完成角色表情、三视图和主题海报，并指导 3D 打印制作实体模型。</em></button>
+<button class="work" aria-haspopup="dialog"><span>03　预览 ↗</span><strong>非遗动画短片 ·《咚咚》</strong><em>在河南采访捶草印花从业者，把技艺的制作过程融入角色动作与场景设计。通过分镜安排少年咚咚学习手艺的故事，完成动画短片。</em></button>
+<a class="project-link" href="index.html#works">浏览完整作品与动画 ↗</a></section><section id="practice" class="section">
+            <h2>课外实践与荣誉</h2>
+            
+            <div class="practice-item">
+                <div class="practice-header">
+                    <h3>大学生三下乡社会实践</h3>
+                    <span class="time">2022.07 - 2022.08</span>
+                </div>
+                <p class="role">学生志愿者</p>
+                <ul class="responsibilities">
+                    <li>参与制定社会实践方案，深入乡村走访调研，收集村民见解与反馈</li>
+                    <li>筹备互动宣传物料，完成宣讲场地布置</li>
+                    <li>累计开展 8 场科普宣讲，传递可持续发展理念</li>
+                    <li>获"优秀志愿者奖"，培养了团队合作精神与沟通能力</li>
+                </ul>
+            </div>
+
+            <div class="practice-item">
+                <div class="practice-header">
+                    <h3>大学生核能科普宣讲活动</h3>
+                    <span class="time">2022.05 - 2022.08</span>
+                </div>
+                <p class="role">团队负责人 / 志愿者</p>
+                <ul class="responsibilities">
+                    <li>作为团队负责人，统筹绿色核能线上线下科普推广，制定活动执行方案</li>
+                    <li>组织团队培训，负责宣传物料制作与场地协调</li>
+                    <li>推动多场科普活动落地，传播核能知识与可持续发展理念</li>
+                </ul>
+            </div>
+
+            <div class="honors-section">
+                <h3>荣誉奖项</h3>
+                <div class="honors-grid">
+                    <div class="honor-item">校级一等奖学金</div>
+                    <div class="honor-item">校级三等奖学金</div>
+                    <div class="honor-item">校级三好学生</div>
+                    <div class="honor-item">优秀团干部</div>
+                    <div class="honor-item">全国大学生广告艺术大赛校级三等奖</div>
+                    <div class="honor-item">优秀志愿者奖</div>
+                </div>
+            </div>
+        </section><section id="skills" class="section">
+            <h2>专业技能</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>语言能力</h3>
+                    <ul>
+                        <li>普通话等级证书</li>
+                        <li>大学英语四级证书</li>
+                        <li>雅思 5.5</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>设计工具</h3>
+                    <ul>
+                        <li>Adobe Photoshop</li>
+                        <li>Adobe Illustrator</li>
+                        <li>Adobe After Effects</li>
+                        <li>Autodesk Maya</li>
+                        <li>Procreate</li>
+                        <li>SAI</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>创意与协作工具</h3>
+                    <ul>
+                        <li>Figma</li>
+                        <li>MS Office</li>
+                        <li>3D 打印</li>
+                    </ul>
+                </div>
+            </div>
+        </section><section id="contact" class="section">
+            <h2>联系方式</h2>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <span class="icon">📧</span>
+                    <div>
+                        <p class="label">邮箱</p>
+                        <p><a href="mailto:shuyczz@163.com">shuyczz@163.com</a></p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <span class="icon">📱</span>
+                    <div>
+                        <p class="label">电话</p>
+                        <p><a href="tel:+8618838080362">+86-18838080362</a></p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <span class="icon">💼</span>
+                    <div>
+                        <p class="label">GitHub</p>
+                        <p><a href="https://github.com/shuruichen1661" target="_blank">github.com/shuruichen1661</a></p>
+                    </div>
+                </div>
+            </div>
+        </section></article></main><footer><a href="#top">回到顶部 ↑</a><button onclick="window.print()">打印简历 ↗</button></footer>
+
+<dialog aria-label="作品原图"><img alt=""><div><button aria-label="上一张">←</button><span aria-live="polite"></span><button aria-label="下一张">→</button><button aria-label="关闭">×</button></div></dialog>
+<script>
+const tiles=[...document.querySelectorAll('.tile')],modal=document.querySelector('dialog'),buttons=modal.querySelectorAll('button')
+let current=0
+function openArt(i){
+ current=(i+tiles.length)%tiles.length
+ const img=tiles[current].querySelector('img')
+ modal.querySelector('img').src=img.src
+ modal.querySelector('img').alt=img.alt
+ modal.querySelector('span').textContent=img.alt
+ if(!modal.open)modal.showModal()
+}
+tiles.forEach((el,i)=>el.onclick=()=>openArt(i))
+document.querySelectorAll('.work').forEach((el,i)=>el.onclick=()=>openArt([0,2,1][i]))
+buttons[0].onclick=()=>openArt(current-1)
+buttons[1].onclick=()=>openArt(current+1)
+buttons[2].onclick=()=>modal.close()
+modal.onclick=e=>{if(e.target===modal)modal.close()}
+modal.onkeydown=e=>{if(e.key==='ArrowLeft')openArt(current-1);if(e.key==='ArrowRight')openArt(current+1)}
+const links=[...document.querySelectorAll('nav a')]
+function update(){let selected=links.filter(a=>document.querySelector(a.hash).getBoundingClientRect().top<innerHeight*.45).pop()
+ if(scrollY+innerHeight>=document.documentElement.scrollHeight-3)selected=links.at(-1)
+ links.forEach(a=>a.classList.toggle('active',a===selected))}
+addEventListener('scroll',update,{passive:true});update()
+</script></body></html>

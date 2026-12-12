@@ -1,0 +1,49 @@
+/* Original artwork cover trial: keep source files untouched. */
+.project-card.original-cover--portrait { width:45%; }
+.original-cover .project-cover { aspect-ratio:auto; background:#050505; overflow:visible; }
+.original-cover .project-cover img { width:100%; height:auto; object-fit:contain; }
+.original-cover .project-cover::after,.original-cover .project-arrow { display:none; }
+.original-cover .project-overlay { position:static; display:block; padding:24px 0 0; margin:0; background:#050505; }
+.original-cover .project-number { color:#aaa4b6; font-size:11px; }
+.original-cover .project-title { font-size:clamp(24px,2.5vw,40px); line-height:1.35; margin-bottom:16px; }
+.original-cover .project-tags { color:#c9c6cf; font-size:12px; }
+.original-cover .project-tags>span { border-color:#ffffff35; }
+.original-cover .project-cover:hover .project-title { color:#d6c5f4; }
+.original-cover .project-cover:focus-visible { outline:2px solid #d6c5f4; outline-offset:8px; }
+@media(max-width:700px) { .project-card.original-cover--portrait { width:100%; } .original-cover .project-overlay { padding-top:18px; } }
+
+/* Match the existing project halo, using the displayed cover artwork. */
+.original-cover .project-glow { display:block; opacity:.09; }
+.original-cover:is(:hover,:focus-within) .project-glow { opacity:.4; transform:scale(1.1); }
+
+/* Keep the central characters of the full-colour poster in the index. */
+.original-cover .project-cover[data-project-id="dragon-boat"] img {
+  aspect-ratio: 1.52;
+  object-fit: cover;
+  object-position: center 47%;
+}
+.original-cover:has([data-project-id="dragon-boat"]) .project-glow {
+  inset: 0 0 auto;
+  aspect-ratio: 1.52;
+  background-position: center 47%;
+}
+
+/* Index only. Counteract enlargement at the image edges without moving captions. */
+.project-card:is(:hover,:focus-within) .project-glow { opacity:.4; }
+.project-card:is(:hover,:focus-within) .project-cover img { transform:none; }
+@media (hover:hover) and (pointer:fine) {
+  .original-cover [data-project-id="yuehui"] img { filter:saturate(.90); }
+  .original-cover [data-project-id="dragon-boat"] img { filter:saturate(.95); }
+  .project-card .project-cover img {
+    clip-path:inset(0);
+    transition:transform .5s cubic-bezier(.2,.7,.2,1), clip-path .5s cubic-bezier(.2,.7,.2,1), filter .5s ease;
+  }
+  .project-card .project-cover:is(:hover,:focus-visible) img { filter:none; }
+  @media (prefers-reduced-motion:no-preference) {
+    .project-card .project-cover:is(:hover,:focus-visible) img {
+      transform:scale(1.025);
+      clip-path:inset(1.219512%);
+    }
+  }
+}
+.motion-paused .project-card .project-cover img { transition:none; transform:none; clip-path:none; }

@@ -1,0 +1,24 @@
+.hero.atelier{display:flex;align-items:center;min-height:clamp(570px,52vw,900px);padding:65px 4% 94px;background:#070717;overflow:hidden}
+.atelier::after,.atelier .hero-kicker,.atelier .hero-light-trails,.atelier .hero-star,.atelier .hero-ribbon{display:none}
+.atelier .hero-art{position:absolute;inset:0;display:block;min-height:0;z-index:-1}
+.studio{position:absolute;inset:0;overflow:hidden;isolation:isolate}
+.atelier .studio img,.studio canvas{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;object-position:64% center;animation:none;pointer-events:none;z-index:0}
+.studio canvas{z-index:1;mix-blend-mode:screen}
+.studio:after{content:"";position:absolute;inset:0;z-index:2;background:linear-gradient(90deg,#050414bd,transparent 56%),linear-gradient(0deg,#06050def,transparent 19%)}
+.atelier .hero-copy{width:44%;text-align:left}
+.atelier h1 em{font-size:min(6.1vw,106px);line-height:1;letter-spacing:-.063em;background:linear-gradient(#fff 20%,#cdadff);background-clip:text;color:transparent}
+.atelier h1 span{font-size:min(4vw,65px);font-weight:600}
+.atelier h1 strong{font-size:clamp(13px,1.25vw,21px);letter-spacing:.25em}
+.atelier .hero-intro{font-size:clamp(14px,1.22vw,21px);text-wrap:balance}
+.atelier .hero-art button{bottom:20px;right:3%;left:auto;top:auto;z-index:5}
+.atelier .hero-art .entrance-replay{left:4%;right:auto}
+.atelier .hero-interactive-stars{pointer-events:none}
+@media(max-width:800px){
+.hero.atelier{display:block;min-height:0;padding:clamp(235px,63vw,440px) 5% 90px}
+.atelier .studio{height:clamp(300px,79vw,550px)}
+.atelier .studio img{object-position:79% center}
+.studio:after{background:linear-gradient(0deg,#070717 0%,#070717bb 13%,transparent 40%)}
+.atelier .hero-copy{width:100%}.atelier h1 em{font-size:12vw}.atelier h1 span{font-size:8vw}
+.atelier .hero-actions{justify-content:flex-start}
+.atelier .hero-art button{position:absolute}
+}

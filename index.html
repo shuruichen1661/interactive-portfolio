@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="陈舒瑞的中英文互动作品集，包含IP设计、动画、UI及视觉作品。">
+    <title>作品集 | 陈舒瑞</title>
+    <link rel="stylesheet" href="portfolio.css">
+    <link rel="stylesheet" href="portfolio-gallery.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Allura&amp;family=Cormorant+Garamond:wght@400;500&amp;display=swap">
+    <link rel="stylesheet" href="entrance.css">
+<link rel="stylesheet" href="project-pages.css">
+<link rel="stylesheet" href="original-cover-trial.css">
+<style>
+.portfolio-nav .back-link,.hero-actions .button-secondary{
+ display:inline-flex;align-items:center;justify-content:center;gap:.45em;white-space:nowrap;font-weight:700;
+ transition:background .2s,box-shadow .2s,transform .2s
+}
+.portfolio-nav .back-link{padding:6px 14px;min-height:38px;color:#231137;background:#d5bcff;border:1px solid #dfccff}
+.hero-actions .button-secondary{background:#7140c4;color:white;border-color:#af88f8;box-shadow:0 3px 22px #9650ff38}
+.portfolio-nav .back-link::after,.hero-actions .button-secondary::after{content:"↗";font-size:1.15em;line-height:1}
+.portfolio-nav .back-link:is(:hover,:focus-visible){background:#f2eaff;color:#231137}
+.hero-actions .button-secondary:is(:hover,:focus-visible){background:#814ed3;color:white}
+.portfolio-nav .back-link:is(:hover,:focus-visible),.hero-actions .button-secondary:is(:hover,:focus-visible){box-shadow:0 0 22px #ae7bff66;outline:2px solid #e2d4ff;outline-offset:3px}
+@media(max-width:480px){
+ .portfolio-nav .nav-actions{gap:7px}
+ .portfolio-nav .back-link,.portfolio-nav .language-toggle{padding:6px 9px;font-size:13px}
+ .hero-actions .button{padding-inline:10px;font-size:13px}
+}
+</style>
+<link rel="stylesheet" href="studio.css"></head>
+<body>
+    <header class="site-header">
+        <nav class="portfolio-nav" aria-label="主导航">
+            <a class="brand" href="resume.html">陈舒瑞 <span>Portfolio</span></a>
+            <div class="nav-actions">
+                <a class="back-link" href="resume.html" data-i18n="backHome">我的简历</a>
+                <button class="language-toggle" type="button" data-action="language" aria-pressed="false">English</button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero atelier" aria-labelledby="hero-title">
+            <div class="hero-light-trails" aria-hidden="true">
+                <svg class="light-trail light-trail-1" viewBox="0 0 500 120" fill="none" focusable="false">
+                    <path class="trail-thread" d="M -20 108 C 115 96 169 8 285 39 S 419 77 520 14" />
+                    <path class="trail-thread trail-thread-faint" d="M -20 112 C 117 89 179 -4 287 39 S 430 69 520 14" />
+                    <path class="trail-bloom" pathLength="100" d="M -20 108 C 115 96 169 8 285 39 S 419 77 520 14" />
+                    <path class="trail-flow" pathLength="100" d="M -20 108 C 115 96 169 8 285 39 S 419 77 520 14" />
+                    <path class="trail-core" pathLength="100" d="M -20 108 C 115 96 169 8 285 39 S 419 77 520 14" />
+                </svg>
+                <svg class="light-trail light-trail-2" viewBox="0 0 500 120" fill="none" focusable="false">
+                    <path class="trail-thread" d="M -20 108 C 115 96 169 8 285 39 S 419 77 520 14" />
+                    <path class="trail-thread trail-thread-faint" d="M -20 112 C 117 89 179 -4 287 39 S 430 69 520 14" />
+                    <path class="trail-bloom" pathLength="100" d="M -20 108 C 115 96 169 8 285 39 S 419 77 520 14" />
+                    <path class="trail-flow" pathLength="100" d="M -20 108 C 115 96 169 8 285 39 S 419 77 520 14" />
+                    <path class="trail-core" pathLength="100" d="M -20 108 C 115 96 169 8 285 39 S 419 77 520 14" />
+                </svg>
+                <svg class="light-trail light-trail-3" viewBox="0 0 500 120" fill="none" focusable="false">
+                    <path class="trail-thread" d="M -20 108 C 115 96 169 8 285 39 S 419 77 520 14" />
+                    <path class="trail-thread trail-thread-faint" d="M -20 112 C 117 89 179 -4 287 39 S 430 69 520 14" />
+                    <path class="trail-bloom" pathLength="100" d="M -20 108 C 115 96 169 8 285 39 S 419 77 520 14" />
+                    <path class="trail-flow" pathLength="100" d="M -20 108 C 115 96 169 8 285 39 S 419 77 520 14" />
+                    <path class="trail-core" pathLength="100" d="M -20 108 C 115 96 169 8 285 39 S 419 77 520 14" />
+                </svg>
+            </div>
+            <div class="hero-meteors" aria-hidden="true">
+                <span class="hero-meteor"></span>
+                <span class="hero-meteor"></span>
+                <span class="hero-meteor"></span>
+                <span class="hero-meteor"></span>
+                <span class="hero-meteor"></span>
+            </div>
+            <span class="hero-star hero-star-one" aria-hidden="true">✦</span>
+            <span class="hero-star hero-star-two" aria-hidden="true">✦</span>
+            <div class="hero-copy">
+                <p class="eyebrow" data-i18n="heroEyebrow">动画 · IP设计 · 互动媒体</p>
+                <p class="hero-kicker" data-i18n="portfolioLabel">个人作品集</p>
+                <h1 id="hero-title"><em>PORTFOLIO</em><span>陈舒瑞</span><strong>SHURUI CHEN</strong></h1>
+                <p class="hero-intro" data-i18n="heroIntro">把文化、角色与叙事做成可观看的视觉语言。</p>
+                <div class="hero-actions">
+                    <a class="button button-primary" href="#works" data-i18n="viewWorks">查看作品</a>
+                    <a class="button button-secondary" href="resume.html" data-i18n="aboutMe">查看动态简历</a>
+                </div>
+            </div>
+            <div class="hero-art"><div class="studio"><img src="studio.png" fetchpriority="high" alt="陈舒瑞在森林工作室绘制分镜，发光的剪纸燕子从画册中飞出"><canvas aria-hidden="true"></canvas></div><button class="motion-toggle" type="button" data-action="toggle-motion" aria-pressed="false" data-i18n="pauseMotion">暂停动画</button>
+            </div>
+            <div class="hero-ribbon" aria-hidden="true">PORTFOLIO <span>PORTFOLIO</span> PORTFOLIO</div>
+        </section>
+
+<section class="portfolio-shell" id="works" aria-labelledby="work-heading">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow" data-i18n="sectionEyebrow">PROJECT INDEX</p>
+                    <h2 id="work-heading" data-i18n="workHeading">项目索引</h2>
+                </div>
+                <div class="filters" role="group" aria-label="项目分类筛选">
+                    <button class="filter-button is-active" type="button" data-filter="all" data-i18n="filterAll">全部</button>
+                    <button class="filter-button" type="button" data-filter="ip" data-i18n="filterIp">IP 设计</button>
+                    <button class="filter-button" type="button" data-filter="animation" data-i18n="filterAnimation">动画</button>
+                    <button class="filter-button" type="button" data-filter="ui" data-i18n="filterUi">UI</button>
+                    <button class="filter-button" type="button" data-filter="visual" data-i18n="filterVisual">视觉作品</button>
+                </div>
+            </div>
+            <div class="project-grid" id="project-grid" aria-live="polite"></div>
+        </section>
+        <section class="intro" id="about" aria-labelledby="page-title">
+            <p class="eyebrow" data-i18n="eyebrow">互动作品集 / SELECTED WORKS</p>
+            <h2 id="page-title" data-i18n="pageTitle">关于我</h2>
+            <p class="intro-copy" data-i18n="introCopy">五组作品，记录从调研、角色设定到页面与实体表达的过程。选择一个项目，查看完整页图与项目概述。</p>
+        </section>
+
+    </main>
+
+    <dialog class="project-dialog" id="project-dialog" aria-labelledby="dialog-title">
+        <div class="stage-scroll" id="stage-scroll">
+            <section class="stage-hero" aria-label="项目首图">
+                <img id="stage-hero-img" class="stage-hero-img" src="" alt="" decoding="async">
+                <div class="stage-shade" aria-hidden="true"></div>
+                <div class="stage-hero-copy">
+                    <p class="eyebrow" id="dialog-category"></p>
+                    <h2 id="dialog-title"></h2>
+                    <div class="dialog-meta" id="dialog-meta"></div>
+                    <p class="stage-summary" id="dialog-summary"></p>
+                </div>
+                <a class="video-link" id="dialog-video" target="_blank" rel="noopener noreferrer" hidden></a>
+                <button class="stage-scroll-hint" type="button" data-action="to-pages" data-i18n="viewPages">查看版面图 ↓</button>
+            </section>
+            <section id="project-video-panel" hidden aria-label="动画视频"><h3>《咚咚》动画 / DongDong</h3><iframe id="project-video-frame" title="咚咚动画视频" allow="fullscreen; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe><p>若播放器未能加载，可使用封面上的视频链接在 B 站观看。</p></section>
+            <section class="project-introduction" aria-label="项目介绍">
+<p class="intro-label">ABOUT THE PROJECT / 项目介绍</p>
+<div class="intro-columns"><p id="intro-zh" lang="zh-CN"></p><p id="intro-en" lang="en"></p></div>
+</section>
+            <section class="stage-viewer" aria-label="项目页图浏览">
+                <div class="gallery">
+                    <button class="gallery-arrow gallery-prev" type="button" data-action="previous" aria-label="上一张">←</button>
+                    <button class="image-button" type="button" data-action="zoom" aria-label="放大当前图片">
+                        <img id="gallery-image" alt="" decoding="async">
+                    </button>
+                    <button class="gallery-arrow gallery-next" type="button" data-action="next" aria-label="下一张">→</button>
+                    <div class="gallery-caption" id="gallery-caption"></div>
+                </div>
+                <p class="source-note" id="dialog-note"></p>
+                <button type="button" id="gallery-auto" aria-pressed="false">暂停 / Pause</button>
+                <div class="stage-thumbs" id="stage-thumbs" aria-label="页面缩略图"></div>
+            </section>
+        </div>
+        <button class="icon-button dialog-close" type="button" data-action="close" aria-label="关闭详情">×</button>
+    </dialog>
+
+    <dialog class="lightbox" id="lightbox" aria-label="放大图片">
+        <button class="icon-button lightbox-close" type="button" data-action="close-lightbox" aria-label="关闭放大图片">×</button>
+        <img id="lightbox-image" alt="">
+    </dialog>
+
+    <footer class="site-footer">
+        <a href="resume.html">陈舒瑞</a><span>·</span><span data-i18n="footerText">互动作品集</span>
+    </footer>
+
+    <script src="portfolio-data.js"></script>
+    <script src="portfolio.js"></script>
+    <script src="portfolio-particles.js"></script>
+    <script src="entrance.js"></script>
+    <script src="hero-stars.js"></script>
+<script src="studio.js"></script></body>
+</html>
